@@ -1,0 +1,11 @@
+# Dataset grande (>100 MB no GitHub)
+creditcard.csv
+
+# Ambientes e cache Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
